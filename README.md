@@ -1,19 +1,20 @@
 # San Diego Jobs
 
-Open roles in San Diego: 33 roles at 17 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=san-diego).** Last updated 2026-12-03.
+Open roles in San Diego: 31 roles at 15 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=san-diego).** Last updated 2026-12-04.
 
-All 33 are listed below. Browse the newest on [warmada.com/jobs/san-diego](https://warmada.com/jobs/san-diego?utm_source=github&utm_medium=list&utm_campaign=san-diego).
+All 31 are listed below. Browse the newest on [warmada.com/jobs/san-diego](https://warmada.com/jobs/san-diego?utm_source=github&utm_medium=list&utm_campaign=san-diego).
 
-**By role:** Software Engineering (1) · Hardware Engineering (1) · Sales (4) · Operations (3) · Finance (1) · HR & Recruiting (1) · Other (22)
+**By role:** Software Engineering (2) · Hardware Engineering (1) · Sales (2) · Operations (3) · Finance (1) · HR & Recruiting (1) · Other (21)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names San Diego. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## Software Engineering (1)
+## Software Engineering (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Aya Healthcare](https://warmada.com/companies/aya-healthcare?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Enterprise Productivity Engineer II | San Diego, CA | Dec 3 | [Apply](https://www.ayahealthcare.com/corporate-careers/jobs/8444449?gh_jid=8444449) · [Find the hiring manager](https://warmada.com/job/aya-healthcare-enterprise-productivity-engineer-ii-beeea187-40f1-4a02-926c-8e558674b794?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [Saronic Technologies](https://warmada.com/companies/saronic-technologies?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Mission Operations Engineer (Program) | San Diego, CA | Nov 25 | [Apply](https://jobs.ashbyhq.com/saronic/3e2a78e3-31a9-4a25-8aaa-00ca9b531927) · [Find the hiring manager](https://warmada.com/job/saronic-technologies-mission-operations-engineer-program-8c65b3d0-c4d9-418b-92f1-cf2ceb7a407f?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 
 ## Hardware Engineering (1)
@@ -22,14 +23,12 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | HavocAI | Drone Integration Engineer | San Diego | Dec 2 | [Apply](https://jobs.ashbyhq.com/havocai/dd4aad04-4a12-4faf-b149-bd84a7e4cdf6) · [Find the hiring manager](https://warmada.com/job/havocai-drone-integration-engineer-f7fb655d-f62d-4803-a50d-96c33fbf2e4e?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 
-## Sales (4)
+## Sales (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | MeBe | ABA Referral &amp; Business Development Specialist | San Diego | Nov 30 | [Apply](https://jobs.ashbyhq.com/mebe/f02896fb-9850-4871-af95-dbcb2db10115) · [Find the hiring manager](https://warmada.com/job/mebe-aba-referral-and-business-development-specialist-9f5680ba-99fd-4b2a-bd04-1bda3d3e5b85?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [EquipmentShare](https://warmada.com/companies/equipmentshare?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Sales Development Associate | San Diego, CA | Nov 20 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8404542) · [Find the hiring manager](https://warmada.com/job/equipmentshare-sales-development-associate-852f0832-4803-40a6-9ff0-060e7134de6e?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
-| [MongoDB](https://warmada.com/companies/mongodb?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Senior Solutions Architect - Application Modernization | California; Los Angeles; San Diego; San Francisco | Nov 20 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8406130) · [Find the hiring manager](https://warmada.com/job/mongodb-senior-solutions-architect-application-modernization-34fc6b0c-222f-4f74-be65-ba532921d554?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
-| [2020 Companies, Inc.](https://warmada.com/companies/2020-companies-inc?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Dell Territory Sales Representative | San Diego, CA | Nov 20 | [Apply](https://2020companies.wd1.myworkdayjobs.com/External_Careers/job/San-Diego-CA/Dell-Territory-Sales-Representative_REQ_117098) · [Find the hiring manager](https://warmada.com/job/2020-companies-inc-dell-territory-sales-representative-c61c9c41-c615-4724-8879-751fdfce6acb?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 
 ## Operations (3)
 
@@ -51,10 +50,12 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Aya Healthcare](https://warmada.com/companies/aya-healthcare?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Recruiting Assistant (Hybrid / On-Site) | San Diego, CA | Nov 24 | [Apply](https://www.ayahealthcare.com/corporate-careers/jobs/8414479?gh_jid=8414479) · [Find the hiring manager](https://warmada.com/job/aya-healthcare-recruiting-assistant-hybrid-on-site-2efdf759-04e3-4ddd-811f-87e18d270dde?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 
-## Other (22)
+## Other (21)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Headlands Research](https://warmada.com/companies/headlands-research?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Laboratory Technician | San Diego, California | Dec 3 | [Apply](https://job-boards.greenhouse.io/headlandsresearch/jobs/4532979009) · [Find the hiring manager](https://warmada.com/job/headlands-research-laboratory-technician-7d7e7ef4-f917-48c0-8012-5ad3bde30ec3?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
+| [Cortica](https://warmada.com/companies/cortica?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Certified Occupational Therapy Assistant (COTA), Part-Time | San Diego, California, United States | Dec 3 | [Apply](https://job-boards.greenhouse.io/cortica/jobs/8971374002) · [Find the hiring manager](https://warmada.com/job/cortica-certified-occupational-therapy-assistant-cota-part-time-7687a740-8fc5-43db-b4af-4eef6ca361b8?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [Abercrombie &amp; Fitch Co.](https://warmada.com/companies/abercrombie-and-fitch-co?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Brand Representative - University Towne Cent, Hollister | San Diego, California | Dec 1 | [Apply](https://abercrombie.wd108.myworkdayjobs.com/anf/job/San-Diego-California/Brand-Representative---University-Towne-Cent--Hollister_JR101206) · [Find the hiring manager](https://warmada.com/job/abercrombie-and-fitch-co-brand-representative-university-towne-cent-hollister-b61593e8-9d7c-4c36-b1cb-0daffc06505c?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [Abercrombie &amp; Fitch Co.](https://warmada.com/companies/abercrombie-and-fitch-co?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Key Lead - Las Americas Premium Outlets, Abercrombie &amp; Fitch | San Diego, California | Dec 1 | [Apply](https://abercrombie.wd108.myworkdayjobs.com/anf/job/San-Diego-California/Key-Lead---Las-Americas-Premium-Outlets--Abercrombie---Fitch_JR102941) · [Find the hiring manager](https://warmada.com/job/abercrombie-and-fitch-co-key-lead-las-americas-premium-outlets-abercrombie-and-f-5503186e-12eb-4331-b28b-f328d4f8e5a6?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [Abercrombie &amp; Fitch Co.](https://warmada.com/companies/abercrombie-and-fitch-co?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Brand Representative - Las Americas Premium Outlets, Abercrombie &amp; Fitch | San Diego, California | Dec 1 | [Apply](https://abercrombie.wd108.myworkdayjobs.com/anf/job/San-Diego-California/Las-Americas-Premium-Outlets--CA--US-ANF_JR100665) · [Find the hiring manager](https://warmada.com/job/abercrombie-and-fitch-co-brand-representative-las-americas-premium-outlets-aberc-d4d09b35-2966-484d-8880-9462a7d7c9f7?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
@@ -74,6 +75,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [Saronic Technologies](https://warmada.com/companies/saronic-technologies?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Director of Growth Innovation | San Diego, CA | Nov 23 | [Apply](https://jobs.ashbyhq.com/saronic/a3312344-2cb9-40c0-b9a7-724de2fa97ee) · [Find the hiring manager](https://warmada.com/job/saronic-technologies-director-of-growth-innovation-bd6d8562-5c19-4256-9da6-56641fa775b5?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | Tempo | Project &amp; Commissioning Engineer | San Diego, CA | Nov 22 | [Apply](https://tempoenergy.com/careers/open-roles/?gh_jid=4517727009) · [Find the hiring manager](https://warmada.com/job/tempo-project-and-commissioning-engineer-6e7be8d0-6533-4b30-a5a8-832935defce0?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | Genesis Molecular AI | Scientist – Immunology and Inflammation | San Diego, CA | Nov 20 | [Apply](https://jobs.ashbyhq.com/genesis-molecular-ai/90e8c915-5f17-4557-ae8d-9ed49652d9a9) · [Find the hiring manager](https://warmada.com/job/genesis-molecular-ai-scientist-immunology-and-inflammation-34dc2932-5ba9-4600-85ae-90c8405e5e03?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
-| [Headlands Research](https://warmada.com/companies/headlands-research?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Sub-Investigator, NP/PA | San Diego, California | Nov 20 | [Apply](https://job-boards.greenhouse.io/headlandsresearch/jobs/4516825009) · [Find the hiring manager](https://warmada.com/job/headlands-research-sub-investigator-np-pa-734f42cd-e656-47ae-8582-17a08cbdee4d?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
-| [Ōura](https://warmada.com/companies/oura?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Senior Algorithm Scientist - New Core Sensing | Hybrid - San Diego, California; Hybrid - San Francisco, California | Nov 19 | [Apply](https://job-boards.greenhouse.io/oura/jobs/4511219009) · [Find the hiring manager](https://warmada.com/job/oura-senior-algorithm-scientist-new-core-sensing-6f499cdf-726a-4f0d-8c33-4650d5e59255?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
-| [Headlands Research](https://warmada.com/companies/headlands-research?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Medical Assistant | San Diego, California | Nov 19 | [Apply](https://job-boards.greenhouse.io/headlandsresearch/jobs/4514412009) · [Find the hiring manager](https://warmada.com/job/headlands-research-medical-assistant-2bd74310-6dd7-4dbc-b39f-35da1cd8476a?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
