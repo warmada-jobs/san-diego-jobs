@@ -1,19 +1,20 @@
 # San Diego Jobs
 
-Open roles in San Diego: 23 roles at 14 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=san-diego).** Last updated 2026-12-10.
+Open roles in San Diego: 26 roles at 16 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=san-diego).** Last updated 2026-12-11.
 
-All 23 are listed below. Browse the newest on [warmada.com/jobs/san-diego](https://warmada.com/jobs/san-diego?utm_source=github&utm_medium=list&utm_campaign=san-diego).
+All 26 are listed below. Browse the newest on [warmada.com/jobs/san-diego](https://warmada.com/jobs/san-diego?utm_source=github&utm_medium=list&utm_campaign=san-diego).
 
-**By role:** Software Engineering (2) · Hardware Engineering (2) · Sales (3) · Operations (2) · Finance (1) · HR & Recruiting (1) · Other (12)
+**By role:** Software Engineering (3) · Hardware Engineering (2) · Sales (3) · Operations (2) · Finance (1) · HR & Recruiting (1) · Other (14)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday and Eightfold every day and keeps the postings that name a US location. A role is on this list when its posting names San Diego. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## Software Engineering (2)
+## Software Engineering (3)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [New Relic](https://warmada.com/companies/new-relic?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Principal Software Engineer - AI Infrastructure | Los Angeles, California, USA; Portland, Oregon, USA; Sacramento, California, USA; San Diego, California, USA; San Francisco, California, USA; Seattle, Washington, USA | Dec 8 | [Apply](https://job-boards.greenhouse.io/newrelic/jobs/5499399008) · [Find the hiring manager](https://warmada.com/job/new-relic-principal-software-engineer-ai-infrastructure-15cebf27-1039-4ca7-8f88-a939cd5054f6?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [Aya Healthcare](https://warmada.com/companies/aya-healthcare?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Enterprise Productivity Engineer II | San Diego, CA | Dec 3 | [Apply](https://www.ayahealthcare.com/corporate-careers/jobs/8444449?gh_jid=8444449) · [Find the hiring manager](https://warmada.com/job/aya-healthcare-enterprise-productivity-engineer-ii-beeea187-40f1-4a02-926c-8e558674b794?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [Zoox](https://warmada.com/companies/zoox?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Senior Software Engineer - Software Core Tools | San Diego, CA | Dec 3 | [Apply](https://jobs.lever.co/zoox/894881b8-3b4d-405b-bb77-d11fd0ce4583) · [Find the hiring manager](https://warmada.com/job/zoox-senior-software-engineer-software-core-tools-323d35e1-f713-442f-8c79-5c56b76537a6?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 
@@ -51,10 +52,12 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Cortica](https://warmada.com/companies/cortica?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Talent Acquisition Associate | San Diego, California, United States | Dec 4 | [Apply](https://job-boards.greenhouse.io/cortica/jobs/8971847002) · [Find the hiring manager](https://warmada.com/job/cortica-talent-acquisition-associate-8d10b556-8b65-4ba4-9198-55993c982b9a?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 
-## Other (12)
+## Other (14)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Olympus Property](https://warmada.com/companies/olympus-property?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Maintenance Technician - Olympus Corsair | San Diego, CA | Dec 9 | [Apply](https://job-boards.greenhouse.io/olympusproperty/jobs/8229678003) · [Find the hiring manager](https://warmada.com/job/olympus-property-maintenance-technician-olympus-corsair-3b1198d4-02f9-4f8d-87f8-b6569f0d5eb0?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
+| [Olympus Property](https://warmada.com/companies/olympus-property?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Leasing Consultant (2+ Years Experience Required) - Olympus Corsair | San Diego, CA | Dec 9 | [Apply](https://job-boards.greenhouse.io/olympusproperty/jobs/8229660003) · [Find the hiring manager](https://warmada.com/job/olympus-property-leasing-consultant-2-years-experience-required-olympus-corsair-a5555f9d-64b0-4845-ab82-7a80e0bd3933?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [2020 Companies, Inc.](https://warmada.com/companies/2020-companies-inc?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Samsung Experience Consultant (PT) | San Diego, CA | Dec 9 | [Apply](https://2020companies.wd1.myworkdayjobs.com/External_Careers/job/San-Diego-CA/Samsung-Experience-Consultant--PT-_REQ_117978) · [Find the hiring manager](https://warmada.com/job/2020-companies-inc-samsung-experience-consultant-pt-68f6d1ea-9e9a-4a32-a08d-cba078756ac5?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [Aya Healthcare](https://warmada.com/companies/aya-healthcare?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Conference Specialist | San Diego, CA | Dec 8 | [Apply](https://www.ayahealthcare.com/corporate-careers/jobs/8464708?gh_jid=8464708) · [Find the hiring manager](https://warmada.com/job/aya-healthcare-conference-specialist-49eb7d33-dec2-4511-ae8f-b8a85bec72fc?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [Headlands Research](https://warmada.com/companies/headlands-research?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Pharmacy Technician | San Diego, California | Dec 7 | [Apply](https://job-boards.greenhouse.io/headlandsresearch/jobs/4539585009) · [Find the hiring manager](https://warmada.com/job/headlands-research-pharmacy-technician-772375e2-c007-4999-98ab-7323464eef46?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
