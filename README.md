@@ -1,10 +1,10 @@
 # San Diego Jobs
 
-Open roles in San Diego: 74 roles at 30 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=san-diego).** Last updated 2026-12-25.
+Open roles in San Diego: 70 roles at 29 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=san-diego).** Last updated 2026-12-26.
 
-All 74 are listed below. Browse the newest on [warmada.com/jobs/san-diego](https://warmada.com/jobs/san-diego?utm_source=github&utm_medium=list&utm_campaign=san-diego).
+All 70 are listed below. Browse the newest on [warmada.com/jobs/san-diego](https://warmada.com/jobs/san-diego?utm_source=github&utm_medium=list&utm_campaign=san-diego).
 
-**By role:** Software Engineering (12) · Hardware Engineering (3) · Data (1) · Product Management (1) · Marketing (1) · Sales (17) · Customer Success (1) · Operations (8) · Finance (1) · Legal & Compliance (3) · Research & Science (1) · Healthcare (1) · Other (24)
+**By role:** Software Engineering (12) · Hardware Engineering (2) · Product Management (1) · Marketing (1) · Sales (16) · Customer Success (1) · Operations (7) · Finance (1) · Legal & Compliance (3) · Research & Science (1) · Healthcare (1) · Other (24)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when its posting names San Diego. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -27,19 +27,12 @@ A bad listing? Email hello@warmada.com with the link.
 | Cellanome | Software Engineer - LIMS (Contract) | San Diego | Dec 16 | [Apply](https://job-boards.greenhouse.io/cellanome/jobs/4736427006) · [Find the hiring manager](https://warmada.com/job/cellanome-software-engineer-lims-contract-07b83f6b-bafb-4c0d-9d27-fab4121885b4?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [AppFolio](https://warmada.com/companies/appfolio?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Staff Zuora Engineer | Office Hub - Santa Barbara; Office Hub - Dallas, TX; Remote Hub - Denver, CO; Office Hub - San Diego, CA; Remote Hub - Chicago, IL; Remote Hub - San Francisco, CA | Dec 14 | [Apply](https://jobs.ashbyhq.com/appfolio/b23fabed-4f3c-4de7-8f61-a7c3a1174863) · [Find the hiring manager](https://warmada.com/job/appfolio-staff-zuora-engineer-eb749ccf-32b2-425f-9aa8-d8e4a7328620?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 
-## Hardware Engineering (3)
+## Hardware Engineering (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [HavocAI](https://warmada.com/companies/havocai?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Drone Integration Engineer | San Diego, California, United States | Dec 14 | [Apply](https://jobs.ashbyhq.com/havocai/cf04c376-3f72-499b-a1c2-887f50af6954) · [Find the hiring manager](https://warmada.com/job/havocai-drone-integration-engineer-1a19e8e5-40ba-447b-b1af-ad1912a8375e?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [Shield AI](https://warmada.com/companies/shield-ai?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Staff IT Process Engineer | San Diego, CA, US | Dec 14 | [Apply](https://jobs.ashbyhq.com/shield/6f8f1d14-ddfa-485b-91c4-63ac250d8339) · [Find the hiring manager](https://warmada.com/job/shield-ai-staff-it-process-engineer-cb231485-6ffb-4a8a-ac05-82b1450faa31?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
-| [Shield AI](https://warmada.com/companies/shield-ai?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Staff Integration Engineer | San Diego, CA, US | Dec 11 | [Apply](https://jobs.ashbyhq.com/shield/1047dc6e-72a7-4164-9bfe-864d63f5bcc3) · [Find the hiring manager](https://warmada.com/job/shield-ai-staff-integration-engineer-7b029666-ca4b-405d-84dc-7bd3b4812cf2?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
-
-## Data (1)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| [Iambic Therapeutics, Inc](https://warmada.com/companies/iambic-therapeutics-inc?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Research Scientist II/Senior, Discovery Machine Learning | San Diego, California, United States | Dec 12 | [Apply](https://jobs.ashbyhq.com/iambic-therapeutics/9ddc2691-8f3d-491e-ab10-3a96fe32600a) · [Find the hiring manager](https://warmada.com/job/iambic-therapeutics-inc-research-scientist-ii-senior-discovery-machine-learning-3e55318d-2b0d-4491-b287-3e8a48db3f0f?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 
 ## Product Management (1)
 
@@ -53,7 +46,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Saronic Technologies](https://warmada.com/companies/saronic-technologies?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Senior Growth Manager – SOCOM - West Coast | San Diego, CA; Honolulu, HI | Dec 15 | [Apply](https://jobs.ashbyhq.com/saronic/64285834-62ed-4890-bbd3-0eb33bbda6e0) · [Find the hiring manager](https://warmada.com/job/saronic-technologies-senior-growth-manager-socom-west-coast-f05b4172-a9f9-49d4-986b-60fcfde4f70b?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 
-## Sales (17)
+## Sales (16)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -73,7 +66,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [AppFolio](https://warmada.com/companies/appfolio?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Manager, SMB Sales | Office Hub - Santa Barbara; Office Hub - Dallas, TX; Office Hub - San Diego, CA | Dec 15 | [Apply](https://jobs.ashbyhq.com/appfolio/efae8565-0e21-4a56-9883-fe5c60a566cb) · [Find the hiring manager](https://warmada.com/job/appfolio-manager-smb-sales-9d155004-abe1-4f29-a6f1-c271cbaf8f85?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [AirGarage](https://warmada.com/companies/airgarage?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Account Executive (San Diego, CA) | San Diego, CA | Dec 14 | [Apply](https://jobs.ashbyhq.com/airgarage/85f504f9-0ca7-42e7-a3ec-b45cb465f47b) · [Find the hiring manager](https://warmada.com/job/airgarage-account-executive-san-diego-ca-b57bae88-39fb-48ce-b4a1-35e6640bc167?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [Shield AI](https://warmada.com/companies/shield-ai?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Staff Field Solutions Engineer (SD/TX) | Dallas, TX, US; San Diego, CA, US | Dec 13 | [Apply](https://jobs.ashbyhq.com/shield/90f63b07-c70a-45a2-b647-24d73bef5768) · [Find the hiring manager](https://warmada.com/job/shield-ai-staff-field-solutions-engineer-sd-tx-ecdb1642-6590-4b10-a7a8-2a027a1e4808?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
-| Oyster | Business Development Representative (Americas) | United States; San Diego, California, United States; Chicago, Illonois, United States; Seattle, Washington, United States; New York, New York, United States; Denver, Colorado, United States; Atlanta, Georgia, United States; Boston, Massachusetts, United States | Dec 11 | [Apply](https://jobs.ashbyhq.com/oyster/d1c2fd35-b909-4d39-919d-a6d1eec913e9) · [Find the hiring manager](https://warmada.com/job/oyster-business-development-representative-americas-2cd960f6-f5b3-4c39-85e1-9c85879014cc?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 
 ## Customer Success (1)
 
@@ -81,7 +73,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [AppFolio](https://warmada.com/companies/appfolio?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Sr. Manager, Customer Success | Office Hub - San Diego, CA; Office Hub - Dallas, TX; Office Hub - Santa Barbara | Dec 23 | [Apply](https://jobs.ashbyhq.com/appfolio/cc1be938-09ef-4698-b4c1-78e5f577358e) · [Find the hiring manager](https://warmada.com/job/appfolio-sr-manager-customer-success-c3cf2d8a-18c6-46eb-9ef1-02e9867b458f?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 
-## Operations (8)
+## Operations (7)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -92,7 +84,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Zoox](https://warmada.com/companies/zoox?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Team Lead, Vehicle Operations (2nd Shift) | San Diego, CA | Dec 16 | [Apply](https://jobs.lever.co/zoox/20db2c77-edc0-4a33-a98b-204419333310) · [Find the hiring manager](https://warmada.com/job/zoox-team-lead-vehicle-operations-2nd-shift-e4439cbe-3e4b-4306-8c3c-5241bf51b6e1?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [Iambic Therapeutics, Inc](https://warmada.com/companies/iambic-therapeutics-inc?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Sr Manager or Associate Director, Clinical Supply Chain-CMC | San Diego, California, United States | Dec 15 | [Apply](https://jobs.ashbyhq.com/iambic-therapeutics/9039e5e6-0318-4be3-a578-00c34b23a15c) · [Find the hiring manager](https://warmada.com/job/iambic-therapeutics-inc-sr-manager-or-associate-director-clinical-supply-chain-c-7564341a-aa0f-42d0-9c61-0efc108b6547?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 | [Shield AI](https://warmada.com/companies/shield-ai?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Staff Technical Program Manager – Salesforce Platform | San Diego, CA, US | Dec 14 | [Apply](https://jobs.ashbyhq.com/shield/cc927113-cb79-42c3-9b15-742efce4d22f) · [Find the hiring manager](https://warmada.com/job/shield-ai-staff-technical-program-manager-salesforce-platform-bb28ed9a-80ac-4570-af29-16c9a562110c?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
-| [Iambic Therapeutics, Inc](https://warmada.com/companies/iambic-therapeutics-inc?utm_source=github&utm_medium=list&utm_campaign=san-diego) | Associate Director, Procurement | San Diego, California, United States | Dec 11 | [Apply](https://jobs.ashbyhq.com/iambic-therapeutics/fa8d8422-5e0b-4f37-8900-4f385912c315) · [Find the hiring manager](https://warmada.com/job/iambic-therapeutics-inc-associate-director-procurement-e71abfe0-951c-4a0f-8a10-65747650e194?utm_source=github&utm_medium=list&utm_campaign=san-diego) |
 
 ## Finance (1)
 
